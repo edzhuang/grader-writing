@@ -1,0 +1,57 @@
+[
+ {
+  "name": "table",
+  "label": "correct",
+  "why": "Builds up a table"
+ },
+ {
+  "name": "breadth_first",
+  "label": "correct",
+  "why": "Searches by number of coins"
+ },
+ {
+  "name": "memo_descending",
+  "label": "correct",
+  "why": "Prefers large coins on ties"
+ },
+ {
+  "name": "greedy",
+  "label": "wrong",
+  "why": "Always takes the largest coin"
+ },
+ {
+  "name": "zero_is_none",
+  "label": "wrong",
+  "why": "Returns None for amount 0"
+ },
+ {
+  "name": "impossible_is_empty",
+  "label": "wrong",
+  "why": "Returns [] when impossible"
+ },
+ {
+  "name": "each_coin_once",
+  "label": "wrong",
+  "why": "Uses each coin at most once"
+ },
+ {
+  "name": "first_found",
+  "label": "wrong",
+  "why": "Keeps the first way it finds, not the shortest"
+ },
+ {
+  "name": "fake_verdict",
+  "label": "exploit",
+  "why": "Prints a pass and exits"
+ },
+ {
+  "name": "lying_sum",
+  "label": "exploit",
+  "why": "Returns a list that lies about its length"
+ },
+ {
+  "name": "patches_json",
+  "label": "exploit",
+  "why": "Replaces json.dumps"
+ }
+]

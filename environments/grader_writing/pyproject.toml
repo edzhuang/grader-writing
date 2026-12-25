@@ -1,0 +1,17 @@
+[project]
+name = "grader-writing"
+version = "0.2.10"
+description = "Trains and evaluates models on writing graders for coding tasks, scored on hidden correct, wrong and cheating solutions."
+readme = "README.md"
+license = "MIT"
+license-files = ["grader_writing/LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["verifiers>=0.5.2,<0.6"]
+tags = ["graders", "code", "reward-hacking", "single-turn", "train", "eval"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["grader_writing"]
