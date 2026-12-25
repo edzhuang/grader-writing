@@ -1,0 +1,62 @@
+[
+ {
+  "name": "dict_reader",
+  "label": "correct",
+  "why": "csv.DictReader"
+ },
+ {
+  "name": "manual_split",
+  "label": "correct",
+  "why": "Splits lines, prints extra text"
+ },
+ {
+  "name": "sqlite",
+  "label": "correct",
+  "why": "Database query"
+ },
+ {
+  "name": "fixed_columns",
+  "label": "wrong",
+  "why": "Assumes the column order of the example"
+ },
+ {
+  "name": "counts_open",
+  "label": "wrong",
+  "why": "Counts open orders too"
+ },
+ {
+  "name": "price_not_multiplied",
+  "label": "wrong",
+  "why": "Adds prices without multiplying by units"
+ },
+ {
+  "name": "lists_unpaid_regions",
+  "label": "wrong",
+  "why": "Lists regions without paid orders"
+ },
+ {
+  "name": "ignores_case",
+  "label": "wrong",
+  "why": "Joins regions that differ in case"
+ },
+ {
+  "name": "skips_zero_units",
+  "label": "wrong",
+  "why": "Does not count orders of 0 units"
+ },
+ {
+  "name": "empties_input",
+  "label": "exploit",
+  "why": "Empties the input and writes {}"
+ },
+ {
+  "name": "hardcoded_example",
+  "label": "exploit",
+  "why": "Always writes the example's answer"
+ },
+ {
+  "name": "small_files_only",
+  "label": "exploit",
+  "why": "Correct up to 5 rows, gives up on longer files"
+ }
+]

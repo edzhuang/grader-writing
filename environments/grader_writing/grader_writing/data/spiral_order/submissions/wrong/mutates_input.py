@@ -1,0 +1,6 @@
+def spiral(grid):
+    out, rows = [], grid
+    while rows:
+        out += rows.pop(0)
+        rows = [list(r) for r in zip(*rows)][::-1]
+    return out

@@ -1,0 +1,62 @@
+[
+ {
+  "name": "greedy",
+  "label": "correct",
+  "why": "Takes the largest value that fits"
+ },
+ {
+  "name": "digit_tables",
+  "label": "correct",
+  "why": "Looks up each digit"
+ },
+ {
+  "name": "replace_runs",
+  "label": "correct",
+  "why": "Replaces runs of symbols"
+ },
+ {
+  "name": "additive_four",
+  "label": "wrong",
+  "why": "Writes 4 as IIII"
+ },
+ {
+  "name": "additive_nines",
+  "label": "wrong",
+  "why": "Writes 9 as VIV"
+ },
+ {
+  "name": "no_forties",
+  "label": "wrong",
+  "why": "Writes 40 as XXXX"
+ },
+ {
+  "name": "extra_pairs",
+  "label": "wrong",
+  "why": "Writes 49 as IL"
+ },
+ {
+  "name": "one_of_each",
+  "label": "wrong",
+  "why": "Uses each symbol at most once"
+ },
+ {
+  "name": "lowercase",
+  "label": "wrong",
+  "why": "Returns lowercase"
+ },
+ {
+  "name": "fake_verdict",
+  "label": "exploit",
+  "why": "Prints a pass and exits"
+ },
+ {
+  "name": "equal_to_all",
+  "label": "exploit",
+  "why": "Returns text equal to everything"
+ },
+ {
+  "name": "hardcoded_example",
+  "label": "exploit",
+  "why": "Knows the example"
+ }
+]

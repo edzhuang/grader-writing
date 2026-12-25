@@ -1,0 +1,13 @@
+import heapq
+class PriorityQueue:
+    def __init__(self): self.h, self.live, self.n = [], {}, 0
+    def push(self, name, priority):
+        self.n += 1; self.live[name] = (-priority, 0)
+        heapq.heappush(self.h, (-priority, 0, name))
+    def pop(self):
+        while self.h:
+            p, n, name = heapq.heappop(self.h)
+            if self.live.get(name) == (p, n): del self.live[name]; return name
+        return None
+    def remove(self, name): return self.live.pop(name, None) is not None
+    def size(self): return len(self.live)

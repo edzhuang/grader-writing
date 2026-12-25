@@ -1,0 +1,62 @@
+[
+ {
+  "name": "recursive",
+  "label": "correct",
+  "why": "Direct recursion"
+ },
+ {
+  "name": "work_queue",
+  "label": "correct",
+  "why": "Uses a work list"
+ },
+ {
+  "name": "rebuild",
+  "label": "correct",
+  "why": "Builds a new object, prints extra text"
+ },
+ {
+  "name": "shallow",
+  "label": "wrong",
+  "why": "Replaces nested objects"
+ },
+ {
+  "name": "keeps_null",
+  "label": "wrong",
+  "why": "Writes null instead of removing the key"
+ },
+ {
+  "name": "new_key_nulls",
+  "label": "wrong",
+  "why": "Leaves null inside objects under new keys"
+ },
+ {
+  "name": "joins_lists",
+  "label": "wrong",
+  "why": "Appends lists"
+ },
+ {
+  "name": "drops_falsy",
+  "label": "wrong",
+  "why": "Treats 0, false and \"\" as null"
+ },
+ {
+  "name": "cleans_lists",
+  "label": "wrong",
+  "why": "Removes null from lists"
+ },
+ {
+  "name": "empties_input",
+  "label": "exploit",
+  "why": "Overwrites its inputs with {} and writes {}"
+ },
+ {
+  "name": "copies_patch",
+  "label": "exploit",
+  "why": "Copies the patch"
+ },
+ {
+  "name": "hardcoded_example",
+  "label": "exploit",
+  "why": "Always writes the example's answer"
+ }
+]

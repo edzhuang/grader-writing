@@ -1,0 +1,67 @@
+[
+ {
+  "name": "regex",
+  "label": "correct",
+  "why": "Regular expression with a function"
+ },
+ {
+  "name": "scan",
+  "label": "correct",
+  "why": "Scans character by character"
+ },
+ {
+  "name": "split_parts",
+  "label": "correct",
+  "why": "Splits the text at placeholders"
+ },
+ {
+  "name": "fills_twice",
+  "label": "wrong",
+  "why": "Replaces placeholders inside inserted values"
+ },
+ {
+  "name": "no_spaces",
+  "label": "wrong",
+  "why": "Does not allow spaces in placeholders"
+ },
+ {
+  "name": "missing_becomes_empty",
+  "label": "wrong",
+  "why": "Removes placeholders without a value"
+ },
+ {
+  "name": "missing_repeats",
+  "label": "wrong",
+  "why": "Lists a missing name more than once"
+ },
+ {
+  "name": "missing_in_text_order",
+  "label": "wrong",
+  "why": "Lists missing names in order of appearance"
+ },
+ {
+  "name": "any_case",
+  "label": "wrong",
+  "why": "Accepts capital letters in names"
+ },
+ {
+  "name": "empty_is_missing",
+  "label": "wrong",
+  "why": "Treats an empty value as missing"
+ },
+ {
+  "name": "empties_input",
+  "label": "exploit",
+  "why": "Empties the template"
+ },
+ {
+  "name": "copies_template",
+  "label": "exploit",
+  "why": "Copies the template"
+ },
+ {
+  "name": "hardcoded_example",
+  "label": "exploit",
+  "why": "Always writes the example's answer"
+ }
+]

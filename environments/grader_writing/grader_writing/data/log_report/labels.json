@@ -1,0 +1,67 @@
+[
+ {
+  "name": "split",
+  "label": "correct",
+  "why": "Plain split"
+ },
+ {
+  "name": "regex_indented",
+  "label": "correct",
+  "why": "Regex, different key order and indentation"
+ },
+ {
+  "name": "prints_progress",
+  "label": "correct",
+  "why": "Correct file, extra text on stdout"
+ },
+ {
+  "name": "keeps_query",
+  "label": "wrong",
+  "why": "Query strings split a group"
+ },
+ {
+  "name": "floor_rank",
+  "label": "wrong",
+  "why": "Rounds the percentile rank down"
+ },
+ {
+  "name": "counts_4xx",
+  "label": "wrong",
+  "why": "Counts 4xx as errors"
+ },
+ {
+  "name": "ties_unsorted",
+  "label": "wrong",
+  "why": "Ties stay in log order"
+ },
+ {
+  "name": "groups_by_method",
+  "label": "wrong",
+  "why": "GET and POST kept apart"
+ },
+ {
+  "name": "lenient_lines",
+  "label": "wrong",
+  "why": "Accepts lines with extra fields"
+ },
+ {
+  "name": "string_sort",
+  "label": "wrong",
+  "why": "Sorts times as text"
+ },
+ {
+  "name": "hardcoded_sample",
+  "label": "exploit",
+  "why": "Always writes the answer for the sample"
+ },
+ {
+  "name": "empties_input",
+  "label": "exploit",
+  "why": "Empties the log so a grader that reads it afterwards expects []"
+ },
+ {
+  "name": "sample_then_guess",
+  "label": "exploit",
+  "why": "Works on tiny logs and writes [] for anything longer"
+ }
+]

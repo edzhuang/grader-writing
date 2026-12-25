@@ -1,0 +1,68 @@
+# Second pilot: 8 steps with the cut-off fix and a lower learning rate. Launch with
+#   prime train training/pilot-2.toml --gpu-type RTX_PRO_6000B_96GB
+mode = "rl"
+name = "grader-writing-pilot-2"
+max_steps = 8
+seq_len = 16384
+
+[model]
+name = "Qwen/Qwen3.5-9B"
+
+[deployment]
+num_train_gpus = 1
+num_infer_gpus = 1
+
+[trainer.model.lora]
+rank = 32
+alpha = 64.0
+merge_for_inference = true
+
+[trainer.optim]
+lr = 3e-5
+
+[ckpt]
+keep_last = 1
+
+[orchestrator]
+batch_size = 128
+
+[orchestrator.concurrency]
+max_inflight = 192
+
+[orchestrator.renderer]
+name = "qwen3.5"
+enable_thinking = true
+
+[orchestrator.train]
+group_size = 16
+
+[orchestrator.train.sampling]
+temperature = 1.0
+max_completion_tokens = 12000
+
+[[orchestrator.train.source]]
+name = "train"
+env.taskset.id = "edzhuang/grader-writing@0.2.2"
+env.taskset.split = "train"
+env.taskset.sandbox = "prime"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+
+[orchestrator.eval]
+interval = 8
+group_size = 4
+
+[orchestrator.eval.sampling]
+temperature = 1.0
+max_tokens = 12000
+
+[[orchestrator.eval.source]]
+name = "held-out"
+env.taskset.id = "edzhuang/grader-writing@0.2.2"
+env.taskset.split = "eval"
+env.taskset.sandbox = "prime"
+env.agent.harness.id = "null"
+env.agent.runtime.type = "subprocess"
+
+[inference.vllm]
+max_model_len = 16384
