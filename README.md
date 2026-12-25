@@ -11,7 +11,7 @@ A reinforcement learning environment for training and evaluating models on writi
 - `authoring/`: the source of all 50 tasks
 - `training/`: configs for the training runs
 - `results/`: write-ups and raw data from the [model tests](results/2026-12-24-new-tasks-test/README.md) and the [training run](results/2026-12-24-main-training-run/README.md)
-- `tests/`: a free scripted model for testing the full loop, attacks on the grading sandbox, and checks on how graders are read from replies
+- `tests/`: attacks on the grading sandbox, and checks on how graders are read from replies
 
 ## Development
 
